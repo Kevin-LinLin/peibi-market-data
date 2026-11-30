@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "as_of": "2026-11-28",
-  "generated_at": "2026-11-28T03:21:55.172Z",
+  "generated_at": "2026-11-30T02:48:11.017Z",
   "model_version": "production-v1-simplified-valuation",
   "assets": {
     "nasdaq100": {
-      "score": 65,
+      "score": 66,
       "investment_status": "偏有吸引力",
       "valuation_status": "偏便宜",
       "confidence": "Medium",
-      "valuation": 65,
+      "valuation": 67,
       "fundamentals": null,
       "market_condition": 75,
       "risk_health": 48,
@@ -18,14 +18,14 @@
       "valuation_inputs": [
         {
           "metric": "forward_pe_fy1",
-          "value": 20.09,
+          "value": 19.67,
           "unit": "x",
-          "observation_date": "2026-11-19",
+          "observation_date": "2026-11-25",
           "source": "State Street SPDR Portfolio Nasdaq-100 ETF (QNDX)",
           "baseline_metric": "forward_pe_10y_mean",
           "baseline_value": 22.82,
           "weight": 1,
-          "score": 64.95398773006134,
+          "score": 67.25460122699386,
           "sample_count": 1,
           "context": "approximate_band"
         }
@@ -48,14 +48,14 @@
       "valuation_inputs": [
         {
           "metric": "forward_pe_fy1",
-          "value": 18.73,
+          "value": 18.72,
           "unit": "x",
-          "observation_date": "2026-11-19",
+          "observation_date": "2026-11-25",
           "source": "State Street SPDR S&P 500 ETF Trust (SPY)",
           "baseline_metric": "forward_pe_10y_mean",
           "baseline_value": 19.03,
           "weight": 1,
-          "score": 51.97057277982134,
+          "score": 52.036258539148726,
           "sample_count": 1,
           "context": "approximate_band"
         }

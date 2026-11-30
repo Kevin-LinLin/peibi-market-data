@@ -9167,6 +9167,62 @@
       "latest_available_checked_at": "2026-11-28T03:21:55.051Z",
       "quality": "automatic verified calculation",
       "status": "available"
+    },
+    {
+      "asset_id": "nasdaq100",
+      "metric": "forward_pe_fy1",
+      "value": 19.67,
+      "unit": "x",
+      "observation_date": "2026-11-25",
+      "published_date": "2026-11-25",
+      "source": "State Street SPDR Portfolio Nasdaq-100 ETF (QNDX)",
+      "source_url": "https://www.ssga.com/us/en/individual/etfs/state-street-spdr-portfolio-nasdaq-100-etf-qndx",
+      "retrieved_at": "2026-11-30T02:47:46.675Z",
+      "latest_available_checked_at": "2026-11-30T02:47:46.675Z",
+      "quality": "official parsed source",
+      "status": "available"
+    },
+    {
+      "asset_id": "nasdaq100",
+      "metric": "pe",
+      "value": 24.24,
+      "unit": "x",
+      "observation_date": "2026-11-25",
+      "published_date": "2026-11-25",
+      "source": "State Street SPDR Portfolio Nasdaq-100 ETF (QNDX)",
+      "source_url": "https://www.ssga.com/us/en/individual/etfs/state-street-spdr-portfolio-nasdaq-100-etf-qndx",
+      "retrieved_at": "2026-11-30T02:47:46.649Z",
+      "latest_available_checked_at": "2026-11-30T02:47:46.649Z",
+      "quality": "official parsed source",
+      "status": "available"
+    },
+    {
+      "asset_id": "sp500",
+      "metric": "forward_pe_fy1",
+      "value": 18.72,
+      "unit": "x",
+      "observation_date": "2026-11-25",
+      "published_date": "2026-11-25",
+      "source": "State Street SPDR S&P 500 ETF Trust (SPY)",
+      "source_url": "https://www.ssga.com/us/en/individual/etfs/state-street-spdr-sp-500-etf-trust-spy",
+      "retrieved_at": "2026-11-30T02:47:46.726Z",
+      "latest_available_checked_at": "2026-11-30T02:47:46.726Z",
+      "quality": "official parsed source",
+      "status": "available"
+    },
+    {
+      "asset_id": "sp500",
+      "metric": "pe",
+      "value": 21.91,
+      "unit": "x",
+      "observation_date": "2026-11-25",
+      "published_date": "2026-11-25",
+      "source": "State Street SPDR S&P 500 ETF Trust (SPY)",
+      "source_url": "https://www.ssga.com/us/en/individual/etfs/state-street-spdr-sp-500-etf-trust-spy",
+      "retrieved_at": "2026-11-30T02:47:46.706Z",
+      "latest_available_checked_at": "2026-11-30T02:47:46.706Z",
+      "quality": "official parsed source",
+      "status": "available"
     }
   ]
 }
