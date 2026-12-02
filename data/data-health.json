@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_daily_attempt": "2026-12-01T09:59:08.382Z",
-  "last_daily_refresh": "2026-12-01T09:59:08.382Z",
+  "last_daily_attempt": "2026-12-02T16:52:52.746Z",
+  "last_daily_refresh": "2026-12-02T16:52:52.746Z",
   "daily_last_run_status": "success",
   "last_weekly_attempt": "2026-11-30T02:48:10.935Z",
   "last_weekly_refresh": "2026-11-30T02:48:10.935Z",
@@ -9,10 +9,10 @@
   "daily_status": "Healthy",
   "weekly_status": "Healthy",
   "weekly_failed_sources": [],
-  "generated_at": "2026-12-01T09:59:08.424Z",
+  "generated_at": "2026-12-02T16:52:52.803Z",
   "assets": {
     "nasdaq100": {
-      "latest_market_date": "2026-11-30",
+      "latest_market_date": "2026-12-01",
       "latest_valuation_date": "2026-11-25",
       "latest_fundamental_date": "2026-07-10",
       "latest_available_checked_at": "2026-11-30T02:47:46.649Z",
@@ -32,14 +32,14 @@
           "latest_available_checked_at": "2026-11-30T02:47:46.675Z"
         }
       },
-      "history_sample_count": 244,
+      "history_sample_count": 248,
       "history_sample_count_by_metric": {
         "pe": 15,
         "forward_pe_fy1": 12
       }
     },
     "sp500": {
-      "latest_market_date": "2026-11-30",
+      "latest_market_date": "2026-12-01",
       "latest_valuation_date": "2026-11-25",
       "latest_fundamental_date": "2026-07-10",
       "latest_available_checked_at": "2026-11-30T02:47:46.706Z",
@@ -59,21 +59,21 @@
           "latest_available_checked_at": "2026-11-30T02:47:46.726Z"
         }
       },
-      "history_sample_count": 232,
+      "history_sample_count": 236,
       "history_sample_count_by_metric": {
         "pe": 15,
         "forward_pe_fy1": 12
       }
     },
     "gold": {
-      "latest_market_date": "2026-12-01",
+      "latest_market_date": "2026-12-02",
       "latest_valuation_date": null,
       "latest_fundamental_date": null,
-      "latest_available_checked_at": "2026-12-01T09:59:08.248Z",
+      "latest_available_checked_at": "2026-12-02T16:52:52.593Z",
       "sla_status": "Healthy",
       "source_status": "supervised",
       "metric_status": {},
-      "history_sample_count": 133,
+      "history_sample_count": 135,
       "history_sample_count_by_metric": {}
     },
     "csi_a500": {
