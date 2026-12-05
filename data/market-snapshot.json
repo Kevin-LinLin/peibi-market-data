@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-04",
-  "generated_at": "2026-12-04T10:41:59.597Z",
+  "as_of": "2026-12-05",
+  "generated_at": "2026-12-05T02:56:37.376Z",
   "model_version": "production-v1-simplified-valuation",
   "assets": {
     "nasdaq100": {
@@ -62,7 +62,7 @@
       ],
       "data_status": "available",
       "model": "production-v1-simplified-valuation",
-      "score_observation_date": "2026-12-02"
+      "score_observation_date": "2026-12-03"
     },
     "gold": {
       "score": 15,
@@ -70,25 +70,25 @@
       "valuation_status": "明显偏贵",
       "confidence": "High",
       "components": {
-        "real_yield": 0.29,
+        "real_yield": 0.25,
         "usd": 3.7,
-        "price_position": 5.33,
-        "long_term_trend": 52.95,
-        "risk_health": 45.35
+        "price_position": 4.84,
+        "long_term_trend": 51.83,
+        "risk_health": 47.99
       },
-      "score_observation_date": "2026-12-04",
-      "latest_input_observation_date": "2026-12-04",
+      "score_observation_date": "2026-12-05",
+      "latest_input_observation_date": "2026-12-05",
       "score_status": "current",
       "data_status": "available",
       "valuation": 5,
       "diagnostics": {
-        "real_yield_percentile": 99.71,
+        "real_yield_percentile": 99.75,
         "usd_percentile": 96.3,
-        "real_price_percentile": 98.5,
-        "rolling_10y_percentile": 90.83,
-        "combined_price_percentile": 94.67,
-        "twelve_month_return": 8.19,
-        "annualized_volatility": 24.78
+        "real_price_percentile": 98.65,
+        "rolling_10y_percentile": 91.67,
+        "combined_price_percentile": 95.16,
+        "twelve_month_return": 12.68,
+        "annualized_volatility": 23.13
       },
       "model": "production-v1-gold-frozen"
     },
