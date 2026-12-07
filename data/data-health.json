@@ -3,66 +3,66 @@
   "last_daily_attempt": "2026-12-05T02:56:37.262Z",
   "last_daily_refresh": "2026-12-05T02:56:37.262Z",
   "daily_last_run_status": "success",
-  "last_weekly_attempt": "2026-11-30T02:48:10.935Z",
-  "last_weekly_refresh": "2026-11-30T02:48:10.935Z",
+  "last_weekly_attempt": "2026-12-07T02:42:49.632Z",
+  "last_weekly_refresh": "2026-12-07T02:42:49.632Z",
   "weekly_last_run_status": "success",
   "daily_status": "Healthy",
   "weekly_status": "Healthy",
   "weekly_failed_sources": [],
-  "generated_at": "2026-12-05T02:56:37.319Z",
+  "generated_at": "2026-12-07T02:42:49.686Z",
   "assets": {
     "nasdaq100": {
       "latest_market_date": "2026-12-03",
-      "latest_valuation_date": "2026-11-25",
+      "latest_valuation_date": "2026-12-03",
       "latest_fundamental_date": "2026-07-10",
-      "latest_available_checked_at": "2026-11-30T02:47:46.649Z",
+      "latest_available_checked_at": "2026-12-07T02:42:38.219Z",
       "sla_status": "Healthy",
       "source_status": "available",
       "metric_status": {
         "pe": {
           "source_status": "available",
           "status": "available",
-          "observation_date": "2026-11-25",
-          "latest_available_checked_at": "2026-11-30T02:47:46.649Z"
+          "observation_date": "2026-12-03",
+          "latest_available_checked_at": "2026-12-07T02:42:38.219Z"
         },
         "forward_pe_fy1": {
           "source_status": "available",
           "status": "available",
-          "observation_date": "2026-11-25",
-          "latest_available_checked_at": "2026-11-30T02:47:46.675Z"
+          "observation_date": "2026-12-03",
+          "latest_available_checked_at": "2026-12-07T02:42:38.248Z"
         }
       },
-      "history_sample_count": 256,
+      "history_sample_count": 258,
       "history_sample_count_by_metric": {
-        "pe": 15,
-        "forward_pe_fy1": 12
+        "pe": 16,
+        "forward_pe_fy1": 13
       }
     },
     "sp500": {
       "latest_market_date": "2026-12-03",
-      "latest_valuation_date": "2026-11-25",
+      "latest_valuation_date": "2026-12-03",
       "latest_fundamental_date": "2026-07-10",
-      "latest_available_checked_at": "2026-11-30T02:47:46.706Z",
+      "latest_available_checked_at": "2026-12-07T02:42:38.296Z",
       "sla_status": "Healthy",
       "source_status": "available",
       "metric_status": {
         "pe": {
           "source_status": "available",
           "status": "available",
-          "observation_date": "2026-11-25",
-          "latest_available_checked_at": "2026-11-30T02:47:46.706Z"
+          "observation_date": "2026-12-03",
+          "latest_available_checked_at": "2026-12-07T02:42:38.296Z"
         },
         "forward_pe_fy1": {
           "source_status": "available",
           "status": "available",
-          "observation_date": "2026-11-25",
-          "latest_available_checked_at": "2026-11-30T02:47:46.726Z"
+          "observation_date": "2026-12-03",
+          "latest_available_checked_at": "2026-12-07T02:42:38.325Z"
         }
       },
-      "history_sample_count": 244,
+      "history_sample_count": 246,
       "history_sample_count_by_metric": {
-        "pe": 15,
-        "forward_pe_fy1": 12
+        "pe": 16,
+        "forward_pe_fy1": 13
       }
     },
     "gold": {
@@ -78,63 +78,63 @@
     },
     "csi_a500": {
       "latest_market_date": null,
-      "latest_valuation_date": "2026-10-30",
+      "latest_valuation_date": "2026-11-30",
       "latest_fundamental_date": null,
-      "latest_available_checked_at": "2026-11-30T02:47:51.656Z",
+      "latest_available_checked_at": "2026-12-07T02:42:41.699Z",
       "sla_status": "Healthy",
       "source_status": "available",
       "metric_status": {
         "pb": {
           "source_status": "available",
           "status": "available",
-          "observation_date": "2026-10-30",
-          "latest_available_checked_at": "2026-11-30T02:47:51.656Z"
+          "observation_date": "2026-11-30",
+          "latest_available_checked_at": "2026-12-07T02:42:41.699Z"
         },
         "rolling_pe": {
           "source_status": "available",
           "status": "available",
-          "observation_date": "2026-10-30",
-          "latest_available_checked_at": "2026-11-30T02:47:57.288Z"
+          "observation_date": "2026-11-30",
+          "latest_available_checked_at": "2026-12-07T02:42:43.333Z"
         }
       },
-      "history_sample_count": 9,
+      "history_sample_count": 11,
       "history_sample_count_by_metric": {
-        "pb": 4,
-        "rolling_pe": 4
+        "pb": 5,
+        "rolling_pe": 5
       }
     },
     "dividend_lowvol100": {
       "latest_market_date": null,
-      "latest_valuation_date": "2026-10-30",
+      "latest_valuation_date": "2026-11-30",
       "latest_fundamental_date": null,
-      "latest_available_checked_at": "2026-11-30T02:47:59.670Z",
+      "latest_available_checked_at": "2026-12-07T02:42:44.566Z",
       "sla_status": "Healthy",
       "source_status": "available",
       "metric_status": {
         "rolling_pe": {
           "source_status": "available",
           "status": "available",
-          "observation_date": "2026-10-30",
-          "latest_available_checked_at": "2026-11-30T02:47:59.670Z"
+          "observation_date": "2026-11-30",
+          "latest_available_checked_at": "2026-12-07T02:42:44.566Z"
         },
         "dividend_yield": {
           "source_status": "available",
           "status": "available",
-          "observation_date": "2026-10-30",
-          "latest_available_checked_at": "2026-11-30T02:48:03.211Z"
+          "observation_date": "2026-11-30",
+          "latest_available_checked_at": "2026-12-07T02:42:45.812Z"
         }
       },
-      "history_sample_count": 9,
+      "history_sample_count": 11,
       "history_sample_count_by_metric": {
-        "rolling_pe": 4,
-        "dividend_yield": 4
+        "rolling_pe": 5,
+        "dividend_yield": 5
       }
     },
     "hangseng_tech": {
       "latest_market_date": null,
       "latest_valuation_date": "2026-10-30",
       "latest_fundamental_date": null,
-      "latest_available_checked_at": "2026-11-30T02:48:04.660Z",
+      "latest_available_checked_at": "2026-12-07T02:42:47.522Z",
       "sla_status": "Healthy",
       "source_status": "available",
       "metric_status": {
@@ -142,7 +142,7 @@
           "source_status": "available",
           "status": "available",
           "observation_date": "2026-10-30",
-          "latest_available_checked_at": "2026-11-30T02:48:04.660Z"
+          "latest_available_checked_at": "2026-12-07T02:42:47.522Z"
         }
       },
       "history_sample_count": 36,
@@ -163,29 +163,29 @@
     },
     "csi_securities": {
       "latest_market_date": null,
-      "latest_valuation_date": "2026-10-30",
+      "latest_valuation_date": "2026-11-30",
       "latest_fundamental_date": null,
-      "latest_available_checked_at": "2026-11-30T02:48:08.949Z",
+      "latest_available_checked_at": "2026-12-07T02:42:48.780Z",
       "sla_status": "Healthy",
       "source_status": "available",
       "metric_status": {
         "pb": {
           "source_status": "available",
           "status": "available",
-          "observation_date": "2026-10-30",
-          "latest_available_checked_at": "2026-11-30T02:48:08.949Z"
+          "observation_date": "2026-11-30",
+          "latest_available_checked_at": "2026-12-07T02:42:48.780Z"
         },
         "rolling_pe": {
           "source_status": "available",
           "status": "available",
-          "observation_date": "2026-10-30",
-          "latest_available_checked_at": "2026-11-30T02:48:10.927Z"
+          "observation_date": "2026-11-30",
+          "latest_available_checked_at": "2026-12-07T02:42:49.620Z"
         }
       },
-      "history_sample_count": 9,
+      "history_sample_count": 11,
       "history_sample_count_by_metric": {
-        "pb": 4,
-        "rolling_pe": 4
+        "pb": 5,
+        "rolling_pe": 5
       }
     }
   }
