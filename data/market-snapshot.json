@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-08",
-  "generated_at": "2026-12-08T07:09:25.636Z",
+  "as_of": "2026-12-09",
+  "generated_at": "2026-12-09T05:55:50.885Z",
   "model_version": "production-v1-simplified-valuation",
   "assets": {
     "nasdaq100": {
-      "score": 62,
+      "score": 61,
       "investment_status": "中性",
       "valuation_status": "合理",
       "confidence": "Medium",
       "valuation": 61,
       "fundamentals": null,
-      "market_condition": 73,
+      "market_condition": 72,
       "risk_health": 47,
       "valuation_context_type": "approximate_band",
       "score_type": "simplified_valuation",
@@ -32,7 +32,7 @@
       ],
       "data_status": "available",
       "model": "production-v1-simplified-valuation",
-      "score_observation_date": "2026-12-07"
+      "score_observation_date": "2026-12-08"
     },
     "sp500": {
       "score": 52,
@@ -72,23 +72,23 @@
       "components": {
         "real_yield": 0.29,
         "usd": 3.12,
-        "price_position": 4.84,
-        "long_term_trend": 51.89,
-        "risk_health": 47.86
+        "price_position": 4.92,
+        "long_term_trend": 52.07,
+        "risk_health": 47.49
       },
-      "score_observation_date": "2026-12-08",
-      "latest_input_observation_date": "2026-12-08",
+      "score_observation_date": "2026-12-09",
+      "latest_input_observation_date": "2026-12-09",
       "score_status": "current",
       "data_status": "available",
       "valuation": 5,
       "diagnostics": {
         "real_yield_percentile": 99.71,
         "usd_percentile": 96.88,
-        "real_price_percentile": 98.65,
+        "real_price_percentile": 98.5,
         "rolling_10y_percentile": 91.67,
-        "combined_price_percentile": 95.16,
-        "twelve_month_return": 12.42,
-        "annualized_volatility": 23.21
+        "combined_price_percentile": 95.08,
+        "twelve_month_return": 11.72,
+        "annualized_volatility": 23.44
       },
       "model": "production-v1-gold-frozen"
     },
