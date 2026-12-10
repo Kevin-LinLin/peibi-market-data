@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-09",
-  "generated_at": "2026-12-09T05:55:50.885Z",
+  "as_of": "2026-12-10",
+  "generated_at": "2026-12-10T09:47:32.747Z",
   "model_version": "production-v1-simplified-valuation",
   "assets": {
     "nasdaq100": {
@@ -11,7 +11,7 @@
       "confidence": "Medium",
       "valuation": 61,
       "fundamentals": null,
-      "market_condition": 72,
+      "market_condition": 71,
       "risk_health": 47,
       "valuation_context_type": "approximate_band",
       "score_type": "simplified_valuation",
@@ -32,7 +32,7 @@
       ],
       "data_status": "available",
       "model": "production-v1-simplified-valuation",
-      "score_observation_date": "2026-12-08"
+      "score_observation_date": "2026-12-09"
     },
     "sp500": {
       "score": 52,
@@ -62,7 +62,7 @@
       ],
       "data_status": "available",
       "model": "production-v1-simplified-valuation",
-      "score_observation_date": "2026-12-07"
+      "score_observation_date": "2026-12-08"
     },
     "gold": {
       "score": 14,
@@ -72,23 +72,23 @@
       "components": {
         "real_yield": 0.29,
         "usd": 3.12,
-        "price_position": 4.92,
-        "long_term_trend": 52.07,
-        "risk_health": 47.49
+        "price_position": 4.84,
+        "long_term_trend": 51.93,
+        "risk_health": 47.78
       },
-      "score_observation_date": "2026-12-09",
-      "latest_input_observation_date": "2026-12-09",
+      "score_observation_date": "2026-12-10",
+      "latest_input_observation_date": "2026-12-10",
       "score_status": "current",
       "data_status": "available",
       "valuation": 5,
       "diagnostics": {
         "real_yield_percentile": 99.71,
         "usd_percentile": 96.88,
-        "real_price_percentile": 98.5,
+        "real_price_percentile": 98.65,
         "rolling_10y_percentile": 91.67,
-        "combined_price_percentile": 95.08,
-        "twelve_month_return": 11.72,
-        "annualized_volatility": 23.44
+        "combined_price_percentile": 95.16,
+        "twelve_month_return": 12.27,
+        "annualized_volatility": 23.26
       },
       "model": "production-v1-gold-frozen"
     },
