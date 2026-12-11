@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-10",
-  "generated_at": "2026-12-10T09:47:32.747Z",
+  "as_of": "2026-12-11",
+  "generated_at": "2026-12-11T10:57:06.124Z",
   "model_version": "production-v1-simplified-valuation",
   "assets": {
     "nasdaq100": {
-      "score": 61,
+      "score": 62,
       "investment_status": "中性",
       "valuation_status": "合理",
       "confidence": "Medium",
       "valuation": 61,
       "fundamentals": null,
-      "market_condition": 71,
+      "market_condition": 75,
       "risk_health": 47,
       "valuation_context_type": "approximate_band",
       "score_type": "simplified_valuation",
@@ -32,7 +32,7 @@
       ],
       "data_status": "available",
       "model": "production-v1-simplified-valuation",
-      "score_observation_date": "2026-12-09"
+      "score_observation_date": "2026-12-10"
     },
     "sp500": {
       "score": 52,
@@ -62,33 +62,33 @@
       ],
       "data_status": "available",
       "model": "production-v1-simplified-valuation",
-      "score_observation_date": "2026-12-08"
+      "score_observation_date": "2026-12-09"
     },
     "gold": {
-      "score": 14,
+      "score": 15,
       "investment_status": "明显偏低",
       "valuation_status": "明显偏贵",
       "confidence": "High",
       "components": {
-        "real_yield": 0.29,
+        "real_yield": 0.4,
         "usd": 3.12,
-        "price_position": 4.84,
-        "long_term_trend": 51.93,
-        "risk_health": 47.78
+        "price_position": 4.92,
+        "long_term_trend": 52.31,
+        "risk_health": 46.94
       },
-      "score_observation_date": "2026-12-10",
-      "latest_input_observation_date": "2026-12-10",
+      "score_observation_date": "2026-12-11",
+      "latest_input_observation_date": "2026-12-11",
       "score_status": "current",
       "data_status": "available",
       "valuation": 5,
       "diagnostics": {
-        "real_yield_percentile": 99.71,
+        "real_yield_percentile": 99.6,
         "usd_percentile": 96.88,
-        "real_price_percentile": 98.65,
+        "real_price_percentile": 98.5,
         "rolling_10y_percentile": 91.67,
-        "combined_price_percentile": 95.16,
-        "twelve_month_return": 12.27,
-        "annualized_volatility": 23.26
+        "combined_price_percentile": 95.08,
+        "twelve_month_return": 10.75,
+        "annualized_volatility": 23.78
       },
       "model": "production-v1-gold-frozen"
     },
