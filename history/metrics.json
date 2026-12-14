@@ -10623,6 +10623,76 @@
       "latest_available_checked_at": "2026-12-12T11:15:10.123Z",
       "quality": "automatic verified calculation",
       "status": "available"
+    },
+    {
+      "asset_id": "hangseng_tech",
+      "metric": "pe",
+      "value": 24.86,
+      "unit": "x",
+      "observation_date": "2026-11-30",
+      "published_date": "2026-11-30",
+      "source": "Hang Seng TECH Index factsheet",
+      "source_url": "https://www.hsi.com.hk/api/wsit-hsi-ddoc-ea-public-website-proxy/v1/content/gcs/download?resource=%2Fpublic-website%2Fwebapp%2Ffactsheets%2Fen-hk%2Fhstech.pdf",
+      "retrieved_at": "2026-12-14T09:34:57.639Z",
+      "latest_available_checked_at": "2026-12-14T09:34:57.639Z",
+      "quality": "official parsed source",
+      "status": "available"
+    },
+    {
+      "asset_id": "nasdaq100",
+      "metric": "forward_pe_fy1",
+      "value": 19.31,
+      "unit": "x",
+      "observation_date": "2026-12-10",
+      "published_date": "2026-12-10",
+      "source": "State Street SPDR Portfolio Nasdaq-100 ETF (QNDX)",
+      "source_url": "https://www.ssga.com/us/en/individual/etfs/state-street-spdr-portfolio-nasdaq-100-etf-qndx",
+      "retrieved_at": "2026-12-14T09:34:51.052Z",
+      "latest_available_checked_at": "2026-12-14T09:34:51.052Z",
+      "quality": "official parsed source",
+      "status": "available"
+    },
+    {
+      "asset_id": "nasdaq100",
+      "metric": "pe",
+      "value": 24.06,
+      "unit": "x",
+      "observation_date": "2026-12-10",
+      "published_date": "2026-12-10",
+      "source": "State Street SPDR Portfolio Nasdaq-100 ETF (QNDX)",
+      "source_url": "https://www.ssga.com/us/en/individual/etfs/state-street-spdr-portfolio-nasdaq-100-etf-qndx",
+      "retrieved_at": "2026-12-14T09:34:51.014Z",
+      "latest_available_checked_at": "2026-12-14T09:34:51.014Z",
+      "quality": "official parsed source",
+      "status": "available"
+    },
+    {
+      "asset_id": "sp500",
+      "metric": "forward_pe_fy1",
+      "value": 18.14,
+      "unit": "x",
+      "observation_date": "2026-12-10",
+      "published_date": "2026-12-10",
+      "source": "State Street SPDR S&P 500 ETF Trust (SPY)",
+      "source_url": "https://www.ssga.com/us/en/individual/etfs/state-street-spdr-sp-500-etf-trust-spy",
+      "retrieved_at": "2026-12-14T09:34:51.170Z",
+      "latest_available_checked_at": "2026-12-14T09:34:51.170Z",
+      "quality": "official parsed source",
+      "status": "available"
+    },
+    {
+      "asset_id": "sp500",
+      "metric": "pe",
+      "value": 21.44,
+      "unit": "x",
+      "observation_date": "2026-12-10",
+      "published_date": "2026-12-10",
+      "source": "State Street SPDR S&P 500 ETF Trust (SPY)",
+      "source_url": "https://www.ssga.com/us/en/individual/etfs/state-street-spdr-sp-500-etf-trust-spy",
+      "retrieved_at": "2026-12-14T09:34:51.132Z",
+      "latest_available_checked_at": "2026-12-14T09:34:51.132Z",
+      "quality": "official parsed source",
+      "status": "available"
     }
   ]
 }
