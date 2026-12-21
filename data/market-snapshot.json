@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-18",
-  "generated_at": "2026-12-18T00:48:25.877Z",
+  "generated_at": "2026-12-21T00:32:29.022Z",
   "model_version": "production-v1-simplified-valuation",
   "assets": {
     "nasdaq100": {
-      "score": 67,
-      "investment_status": "偏有吸引力",
-      "valuation_status": "偏便宜",
+      "score": 63,
+      "investment_status": "中性",
+      "valuation_status": "合理",
       "confidence": "Medium",
-      "valuation": 69,
+      "valuation": 63,
       "fundamentals": null,
       "market_condition": 74,
       "risk_health": 47,
@@ -18,28 +18,28 @@
       "valuation_inputs": [
         {
           "metric": "forward_pe_fy1",
-          "value": 19.31,
+          "value": 20.4,
           "unit": "x",
-          "observation_date": "2026-12-10",
+          "observation_date": "2026-12-17",
           "source": "State Street SPDR Portfolio Nasdaq-100 ETF (QNDX)",
           "baseline_metric": "forward_pe_10y_mean",
           "baseline_value": 22.82,
           "weight": 1,
-          "score": 69.22655565293603,
+          "score": 63.255915863277835,
           "sample_count": 1,
           "context": "approximate_band"
         }
       ],
       "data_status": "available",
       "model": "production-v1-simplified-valuation",
-      "score_observation_date": "2026-12-16"
+      "score_observation_date": "2026-12-17"
     },
     "sp500": {
-      "score": 58,
+      "score": 56,
       "investment_status": "中性",
       "valuation_status": "合理",
       "confidence": "Medium",
-      "valuation": 56,
+      "valuation": 53,
       "fundamentals": null,
       "market_condition": 66,
       "risk_health": 60,
@@ -48,21 +48,21 @@
       "valuation_inputs": [
         {
           "metric": "forward_pe_fy1",
-          "value": 18.14,
+          "value": 18.56,
           "unit": "x",
-          "observation_date": "2026-12-10",
+          "observation_date": "2026-12-17",
           "source": "State Street SPDR S&P 500 ETF Trust (SPY)",
           "baseline_metric": "forward_pe_10y_mean",
           "baseline_value": 19.03,
           "weight": 1,
-          "score": 55.84603258013664,
+          "score": 53.087230688386775,
           "sample_count": 1,
           "context": "approximate_band"
         }
       ],
       "data_status": "available",
       "model": "production-v1-simplified-valuation",
-      "score_observation_date": "2026-12-16"
+      "score_observation_date": "2026-12-17"
     },
     "gold": {
       "score": 14,
