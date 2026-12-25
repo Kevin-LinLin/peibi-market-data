@@ -1,23 +1,23 @@
 {
-  "run_id": "daily-2026-12-24T01:34:57.273Z",
+  "run_id": "daily-2026-12-25T01:28:12.011Z",
   "run_type": "daily",
-  "started_at": "2026-12-24T01:34:57.273Z",
-  "finished_at": "2026-12-24T01:34:58.239Z",
+  "started_at": "2026-12-25T01:28:12.011Z",
+  "finished_at": "2026-12-25T01:28:12.483Z",
   "success": true,
   "updated_metrics": [
     "nasdaq100:price",
-    "sp500:price",
     "gold:price",
-    "gold:real_yield",
     "nasdaq100:volatility",
     "nasdaq100:drawdown",
-    "nasdaq100:trend",
-    "sp500:volatility",
-    "sp500:drawdown",
-    "sp500:trend"
+    "nasdaq100:trend"
   ],
   "unchanged_metrics": [
+    "sp500:price",
+    "gold:real_yield",
     "gold:usd_index",
+    "sp500:volatility",
+    "sp500:drawdown",
+    "sp500:trend",
     "gold:volatility",
     "gold:trend",
     "gold:drawdown",
