@@ -11407,6 +11407,76 @@
       "latest_available_checked_at": "2026-12-25T01:28:12.446Z",
       "quality": "automatic verified calculation",
       "status": "available"
+    },
+    {
+      "asset_id": "gold",
+      "metric": "price",
+      "value": 3636.98999,
+      "unit": "USD/troy oz",
+      "observation_date": "2026-12-26",
+      "published_date": "2026-12-26",
+      "source": "Gold API",
+      "source_url": "https://api.gold-api.com/price/XAU",
+      "retrieved_at": "2026-12-26T01:23:21.335Z",
+      "latest_available_checked_at": "2026-12-26T01:23:21.335Z",
+      "quality": "automatic verified",
+      "status": "available"
+    },
+    {
+      "asset_id": "nasdaq100",
+      "metric": "drawdown",
+      "value": -10.3161,
+      "unit": "%",
+      "observation_date": "2026-12-24",
+      "published_date": "2026-12-24",
+      "source": "FRED NASDAQ100 derived daily history",
+      "source_url": "https://fred.stlouisfed.org/series/NASDAQ100",
+      "retrieved_at": "2026-12-26T01:23:21.488Z",
+      "latest_available_checked_at": "2026-12-26T01:23:21.488Z",
+      "quality": "automatic verified calculation",
+      "status": "available"
+    },
+    {
+      "asset_id": "nasdaq100",
+      "metric": "price",
+      "value": 28003.51,
+      "unit": "index points",
+      "observation_date": "2026-12-24",
+      "published_date": "2026-12-24",
+      "source": "FRED",
+      "source_url": "https://fred.stlouisfed.org/series/NASDAQ100",
+      "retrieved_at": "2026-12-26T01:23:20.660Z",
+      "latest_available_checked_at": "2026-12-26T01:23:20.660Z",
+      "quality": "automatic verified",
+      "status": "available"
+    },
+    {
+      "asset_id": "nasdaq100",
+      "metric": "trend",
+      "value": -1.0431,
+      "unit": "%",
+      "observation_date": "2026-12-24",
+      "published_date": "2026-12-24",
+      "source": "FRED NASDAQ100 derived daily history",
+      "source_url": "https://fred.stlouisfed.org/series/NASDAQ100",
+      "retrieved_at": "2026-12-26T01:23:21.488Z",
+      "latest_available_checked_at": "2026-12-26T01:23:21.488Z",
+      "quality": "automatic verified calculation",
+      "status": "available"
+    },
+    {
+      "asset_id": "nasdaq100",
+      "metric": "volatility",
+      "value": 24.2464,
+      "unit": "%",
+      "observation_date": "2026-12-24",
+      "published_date": "2026-12-24",
+      "source": "FRED NASDAQ100 derived daily history",
+      "source_url": "https://fred.stlouisfed.org/series/NASDAQ100",
+      "retrieved_at": "2026-12-26T01:23:21.488Z",
+      "latest_available_checked_at": "2026-12-26T01:23:21.488Z",
+      "quality": "automatic verified calculation",
+      "status": "available"
     }
   ]
 }
