@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-26",
-  "generated_at": "2026-12-26T01:23:21.638Z",
+  "generated_at": "2026-12-28T01:25:13.309Z",
   "model_version": "production-v1-simplified-valuation",
   "assets": {
     "nasdaq100": {
-      "score": 61,
+      "score": 59,
       "investment_status": "中性",
       "valuation_status": "合理",
       "confidence": "Medium",
-      "valuation": 63,
+      "valuation": 60,
       "fundamentals": null,
       "market_condition": 65,
       "risk_health": 46,
@@ -18,14 +18,14 @@
       "valuation_inputs": [
         {
           "metric": "forward_pe_fy1",
-          "value": 20.4,
+          "value": 21.08,
           "unit": "x",
-          "observation_date": "2026-12-17",
+          "observation_date": "2026-12-24",
           "source": "State Street SPDR Portfolio Nasdaq-100 ETF (QNDX)",
           "baseline_metric": "forward_pe_10y_mean",
           "baseline_value": 22.82,
           "weight": 1,
-          "score": 63.255915863277835,
+          "score": 59.53111305872042,
           "sample_count": 1,
           "context": "approximate_band"
         }
@@ -35,11 +35,11 @@
       "score_observation_date": "2026-12-24"
     },
     "sp500": {
-      "score": 55,
+      "score": 52,
       "investment_status": "中性",
       "valuation_status": "合理",
       "confidence": "Medium",
-      "valuation": 53,
+      "valuation": 49,
       "fundamentals": null,
       "market_condition": 58,
       "risk_health": 60,
@@ -48,21 +48,21 @@
       "valuation_inputs": [
         {
           "metric": "forward_pe_fy1",
-          "value": 18.56,
+          "value": 19.16,
           "unit": "x",
-          "observation_date": "2026-12-17",
+          "observation_date": "2026-12-24",
           "source": "State Street SPDR S&P 500 ETF Trust (SPY)",
           "baseline_metric": "forward_pe_10y_mean",
           "baseline_value": 19.03,
           "weight": 1,
-          "score": 53.087230688386775,
+          "score": 49.14608512874409,
           "sample_count": 1,
           "context": "approximate_band"
         }
       ],
       "data_status": "available",
       "model": "production-v1-simplified-valuation",
-      "score_observation_date": "2026-12-23"
+      "score_observation_date": "2026-12-24"
     },
     "gold": {
       "score": 14,
