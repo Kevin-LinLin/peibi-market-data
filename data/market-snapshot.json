@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-31",
-  "generated_at": "2026-12-31T01:46:10.690Z",
+  "as_of": "2027-01-01",
+  "generated_at": "2027-01-01T01:56:58.660Z",
   "model_version": "production-v1-simplified-valuation",
   "assets": {
     "nasdaq100": {
@@ -11,7 +11,7 @@
       "confidence": "Medium",
       "valuation": 60,
       "fundamentals": null,
-      "market_condition": 67,
+      "market_condition": 68,
       "risk_health": 46,
       "valuation_context_type": "approximate_band",
       "score_type": "simplified_valuation",
@@ -32,7 +32,7 @@
       ],
       "data_status": "available",
       "model": "production-v1-simplified-valuation",
-      "score_observation_date": "2026-12-29"
+      "score_observation_date": "2026-12-30"
     },
     "sp500": {
       "score": 52,
@@ -73,11 +73,11 @@
         "real_yield": 0.29,
         "usd": 2.68,
         "price_position": 5.33,
-        "long_term_trend": 53.81,
-        "risk_health": 42.88
+        "long_term_trend": 53.44,
+        "risk_health": 43.99
       },
-      "score_observation_date": "2026-12-31",
-      "latest_input_observation_date": "2026-12-31",
+      "score_observation_date": "2027-01-01",
+      "latest_input_observation_date": "2027-01-01",
       "score_status": "current",
       "data_status": "available",
       "valuation": 5,
@@ -87,8 +87,8 @@
         "real_price_percentile": 98.5,
         "rolling_10y_percentile": 90.83,
         "combined_price_percentile": 94.67,
-        "twelve_month_return": 4.75,
-        "annualized_volatility": 26.32
+        "twelve_month_return": 6.22,
+        "annualized_volatility": 25.63
       },
       "model": "production-v1-gold-frozen"
     },
