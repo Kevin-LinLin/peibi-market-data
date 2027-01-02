@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_daily_attempt": "2027-01-01T01:56:58.545Z",
-  "last_daily_refresh": "2027-01-01T01:56:58.545Z",
+  "last_daily_attempt": "2027-01-02T02:02:36.188Z",
+  "last_daily_refresh": "2027-01-02T02:02:36.188Z",
   "daily_last_run_status": "success",
   "last_weekly_attempt": "2026-12-28T01:25:13.222Z",
   "last_weekly_refresh": "2026-12-28T01:25:13.222Z",
@@ -9,10 +9,10 @@
   "daily_status": "Healthy",
   "weekly_status": "Healthy",
   "weekly_failed_sources": [],
-  "generated_at": "2027-01-01T01:56:58.605Z",
+  "generated_at": "2027-01-02T02:02:36.232Z",
   "assets": {
     "nasdaq100": {
-      "latest_market_date": "2026-12-30",
+      "latest_market_date": "2026-12-31",
       "latest_valuation_date": "2026-12-24",
       "latest_fundamental_date": "2026-07-10",
       "latest_available_checked_at": "2026-12-28T01:25:03.942Z",
@@ -32,7 +32,7 @@
           "latest_available_checked_at": "2026-12-28T01:25:03.966Z"
         }
       },
-      "history_sample_count": 320,
+      "history_sample_count": 324,
       "history_sample_count_by_metric": {
         "pe": 19,
         "forward_pe_fy1": 16
@@ -66,14 +66,14 @@
       }
     },
     "gold": {
-      "latest_market_date": "2027-01-01",
+      "latest_market_date": "2027-01-02",
       "latest_valuation_date": null,
       "latest_fundamental_date": null,
-      "latest_available_checked_at": "2027-01-01T01:56:58.414Z",
+      "latest_available_checked_at": "2027-01-02T02:02:36.001Z",
       "sla_status": "Healthy",
       "source_status": "supervised",
       "metric_status": {},
-      "history_sample_count": 173,
+      "history_sample_count": 174,
       "history_sample_count_by_metric": {}
     },
     "csi_a500": {

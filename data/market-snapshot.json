@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "as_of": "2027-01-01",
-  "generated_at": "2027-01-01T01:56:58.660Z",
+  "as_of": "2027-01-02",
+  "generated_at": "2027-01-02T02:02:36.270Z",
   "model_version": "production-v1-simplified-valuation",
   "assets": {
     "nasdaq100": {
@@ -11,7 +11,7 @@
       "confidence": "Medium",
       "valuation": 60,
       "fundamentals": null,
-      "market_condition": 68,
+      "market_condition": 69,
       "risk_health": 46,
       "valuation_context_type": "approximate_band",
       "score_type": "simplified_valuation",
@@ -32,7 +32,7 @@
       ],
       "data_status": "available",
       "model": "production-v1-simplified-valuation",
-      "score_observation_date": "2026-12-30"
+      "score_observation_date": "2026-12-31"
     },
     "sp500": {
       "score": 52,
@@ -76,8 +76,8 @@
         "long_term_trend": 53.44,
         "risk_health": 43.99
       },
-      "score_observation_date": "2027-01-01",
-      "latest_input_observation_date": "2027-01-01",
+      "score_observation_date": "2027-01-02",
+      "latest_input_observation_date": "2027-01-02",
       "score_status": "current",
       "data_status": "available",
       "valuation": 5,

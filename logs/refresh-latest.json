@@ -1,19 +1,19 @@
 {
-  "run_id": "daily-2027-01-01T01:56:57.910Z",
+  "run_id": "daily-2027-01-02T02:02:35.160Z",
   "run_type": "daily",
-  "started_at": "2027-01-01T01:56:57.910Z",
-  "finished_at": "2027-01-01T01:56:58.545Z",
+  "started_at": "2027-01-02T02:02:35.160Z",
+  "finished_at": "2027-01-02T02:02:36.188Z",
   "success": true,
   "updated_metrics": [
     "nasdaq100:price",
     "gold:price",
-    "gold:real_yield",
     "nasdaq100:volatility",
     "nasdaq100:drawdown",
     "nasdaq100:trend"
   ],
   "unchanged_metrics": [
     "sp500:price",
+    "gold:real_yield",
     "gold:usd_index",
     "sp500:volatility",
     "sp500:drawdown",
